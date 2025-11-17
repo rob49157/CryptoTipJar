@@ -1,0 +1,26 @@
+# 🚀 Web3 Tip Jar (Live on Sepolia)
+
+A decentralized tipping app where anyone can send ETH + a public message — **stored forever on Ethereum**.
+
+### Tech Stack
+- **Smart Contract**: Solidity (Hardhat)
+- **Frontend**: React + ethers.js
+- **Wallet**: MetaMask
+- **Chain**: Sepolia Testnet
+- **Hosting**: Vercel
+
+### Features
+- Send ETH + message
+- View all tips (on-chain)
+- Owner withdraw
+- Real-time updates (events)
+
+### Live Demo
+👉 https://roberto-tipjar.vercel.app
+
+### Why I Built It
+To learn full-stack Web3: from writing secure contracts to connecting wallets and deploying live dApps.
+
+> “First project shipped in 48 hours. Now accepting real tips!”
+
+#Web3 #Ethereum #Solidity #BuildInPublic
